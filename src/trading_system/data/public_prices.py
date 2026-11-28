@@ -316,6 +316,8 @@ def fetch_quotes(
 
 
 def _cex_quote(books: MarketBooks, target: PriceTarget, need_daily: set[PriceTarget]) -> Quote | None:
+    if target.venue == "coingecko":
+        return None
     if not target.symbol:
         return None
     want_daily = target in need_daily
@@ -358,6 +360,11 @@ def _coingecko_quotes(
     for target in targets:
         ticker = target.ticker
         if not ticker:
+            continue
+        if target.coingecko_id:
+            cid = target.coingecko_id.strip().lower()
+            id_cache[ticker] = cid
+            resolved[target] = cid
             continue
         cached = id_cache.get(ticker)
         if cached:
