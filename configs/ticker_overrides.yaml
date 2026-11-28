@@ -1,0 +1,36 @@
+# Ánh xạ cứng ticker → mã sàn / CoinGecko.
+# Dùng khi Notion ghi đúng nhưng parser dễ nhầm, hoặc cặp không trùng ticker (BABY1).
+# Không chứa secret.
+
+tickers:
+  BABY:
+    venue: bybit
+    symbol: BABY1USDT
+    market: spot
+  CLANKER:
+    venue: coingecko
+    coingecko_id: tokenbot-2
+  "0G":
+    venue: bybit
+    symbol: 0GUSDT
+    market: spot
+  ZAMA:
+    venue: bybit
+    symbol: ZAMAUSDT
+    market: spot
+  SENT:
+    venue: bybit
+    symbol: SENTUSDT
+    market: spot
+  AZTEC:
+    venue: bybit
+    symbol: AZTECUSDT
+    market: spot
+  BREV:
+    venue: bybit
+    symbol: BREVUSDT
+    market: spot
+  PROVE:
+    venue: bybit
+    symbol: PROVEUSDT
+    market: spot
