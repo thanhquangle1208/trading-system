@@ -12,9 +12,9 @@
     "SECZ": "securitize-corp",
     "STABLE": "stable-2"
   },
-  "last_digest_date": "2026-12-08",
+  "last_digest_date": "2026-12-09",
   "lease": {
-    "heartbeat_utc": "2026-12-08T16:54:50Z",
+    "heartbeat_utc": "2026-12-09T02:27:12Z",
     "holder": "github"
   },
   "version": 1,
@@ -161,7 +161,7 @@
     },
     "41e85969-3b15-817b-af11-c46df892c8e1": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "41e85969-3b15-8185-8033-d7081ce00775": {
@@ -237,7 +237,7 @@
     "41e85969-3b15-81bf-810b-cbc6b0d5445f": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "0.2"
     },
     "41e85969-3b15-81c0-9985-e3796348200c": {
       "approach_armed": true,
