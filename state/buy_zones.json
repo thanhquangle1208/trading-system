@@ -14,7 +14,7 @@
   },
   "last_digest_date": "2026-12-20",
   "lease": {
-    "heartbeat_utc": "2026-12-20T01:27:30Z",
+    "heartbeat_utc": "2026-12-20T07:00:17Z",
     "holder": "github"
   },
   "version": 1,
@@ -351,7 +351,7 @@
     },
     "41f85969-3b15-814d-ab6f-fe9a474d7225": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "41f85969-3b15-815d-9e03-e3d8d91ff2ed": {
