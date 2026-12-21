@@ -15,7 +15,7 @@
   },
   "last_digest_date": "2026-12-21",
   "lease": {
-    "heartbeat_utc": "2026-12-21T16:01:57Z",
+    "heartbeat_utc": "2026-12-21T23:00:08Z",
     "holder": "github"
   },
   "version": 1,
@@ -262,7 +262,7 @@
     },
     "41e85969-3b15-81c8-bbbf-ce6cf87fbc8d": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "41e85969-3b15-81cc-8af8-e9a503262728": {
@@ -322,7 +322,7 @@
     },
     "41e85969-3b15-81fe-a300-f9f3d90c9dce": {
       "approach_armed": true,
-      "inside": true,
+      "inside": false,
       "invalidation_level_key": null
     },
     "41f85969-3b15-811e-a26e-ec5cbb7ec237": {
@@ -602,7 +602,7 @@
     },
     "42585969-3b15-81ac-8e5b-f0dc90c2a8a5": {
       "approach_armed": true,
-      "inside": true,
+      "inside": false,
       "invalidation_level_key": null
     },
     "42585969-3b15-81c0-ac59-d46c878a93eb": {
