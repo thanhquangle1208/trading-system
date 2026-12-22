@@ -15,7 +15,7 @@
   },
   "last_digest_date": "2026-12-22",
   "lease": {
-    "heartbeat_utc": "2026-12-22T11:18:23Z",
+    "heartbeat_utc": "2026-12-22T18:04:51Z",
     "holder": "github"
   },
   "version": 1,
@@ -23,7 +23,7 @@
     "41e85969-3b15-8107-a1dc-ed1aa4c37e02": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "0.008"
     },
     "41e85969-3b15-810c-b2ec-e2a768b4004c": {
       "approach_armed": true,
@@ -32,7 +32,7 @@
     },
     "41e85969-3b15-810e-a8c8-cf02d9424d12": {
       "approach_armed": true,
-      "inside": true,
+      "inside": false,
       "invalidation_level_key": null
     },
     "41e85969-3b15-8113-83c2-febdb208af57": {
@@ -52,7 +52,7 @@
     },
     "41e85969-3b15-8114-96b8-edc26c81f530": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "41e85969-3b15-8117-b0f2-fa69e9013eb5": {
@@ -83,7 +83,7 @@
     "41e85969-3b15-8138-a60c-d911986f328d": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "0.0068"
     },
     "41e85969-3b15-8144-8676-c81b491d0f93": {
       "approach_armed": true,
@@ -163,7 +163,7 @@
     "41e85969-3b15-817b-af11-c46df892c8e1": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "6"
     },
     "41e85969-3b15-8185-8033-d7081ce00775": {
       "approach_armed": true,
@@ -178,7 +178,7 @@
     "41e85969-3b15-818a-b8c2-e89f7a8ff67f": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "0.0054"
     },
     "41e85969-3b15-8193-b5ae-ea0493e88568": {
       "approach_armed": true,
@@ -197,7 +197,7 @@
     },
     "41e85969-3b15-819f-9218-c94663d87c58": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "41e85969-3b15-81af-8c60-f9c4c571ada7": {
@@ -283,7 +283,7 @@
     "41e85969-3b15-81d1-8443-ec227e52cb7c": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "5.7"
     },
     "41e85969-3b15-81d8-b699-f5425b8efb22": {
       "approach_armed": true,
@@ -327,7 +327,7 @@
     },
     "41f85969-3b15-811e-a26e-ec5cbb7ec237": {
       "approach_armed": true,
-      "inside": true,
+      "inside": false,
       "invalidation_level_key": null
     },
     "41f85969-3b15-8129-b5d8-d3c542a441a1": {
@@ -397,7 +397,7 @@
     },
     "41f85969-3b15-8188-a9da-e1c4576261f7": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "41f85969-3b15-8199-9a6e-d9647b332ea8": {
@@ -447,7 +447,7 @@
     },
     "41f85969-3b15-81ca-a219-e721b8be9a73": {
       "approach_armed": true,
-      "inside": true,
+      "inside": false,
       "invalidation_level_key": null
     },
     "41f85969-3b15-81d5-b178-ecbf968bc3c9": {
@@ -547,7 +547,7 @@
     },
     "42585969-3b15-8160-aae9-e29457c8cc35": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "42585969-3b15-8170-829c-d24cb4186aa0": {
@@ -642,7 +642,7 @@
     },
     "42585969-3b15-81e1-b8d3-d7ca66e960a9": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "42585969-3b15-81ea-b3e8-c2918cf2a913": {
@@ -657,7 +657,7 @@
     },
     "42585969-3b15-81f0-99a9-fd3e883fa495": {
       "approach_armed": true,
-      "inside": true,
+      "inside": false,
       "invalidation_level_key": null
     },
     "42585969-3b15-81f4-8110-dea88c82fad7": {
