@@ -13,9 +13,9 @@
     "STABLE": "stable-2",
     "XTEN": "extended-2"
   },
-  "last_digest_date": "2026-12-21",
+  "last_digest_date": "2026-12-22",
   "lease": {
-    "heartbeat_utc": "2026-12-21T23:00:08Z",
+    "heartbeat_utc": "2026-12-22T03:51:56Z",
     "holder": "github"
   },
   "version": 1,
@@ -102,13 +102,13 @@
     },
     "41e85969-3b15-8146-b48f-dd8752135d4c": {
       "approach_armed": true,
-      "inside": true,
+      "inside": false,
       "invalidation_level_key": null
     },
     "41e85969-3b15-814b-a48f-f99f92b25c09": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "92"
     },
     "41e85969-3b15-814c-bb0c-df2b22241fd4": {
       "approach_armed": true,
@@ -202,7 +202,7 @@
     },
     "41e85969-3b15-81af-8c60-f9c4c571ada7": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "41e85969-3b15-81b0-bdaa-dfac247cf3c4": {
@@ -218,7 +218,7 @@
     "41e85969-3b15-81b4-9b05-d89e6d346b58": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "1520"
     },
     "41e85969-3b15-81b5-b4e2-fa4e08c97b43": {
       "approach_armed": true,
@@ -278,7 +278,7 @@
     "41e85969-3b15-81ce-a829-d5383c0427f4": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "4.4"
     },
     "41e85969-3b15-81d1-8443-ec227e52cb7c": {
       "approach_armed": true,
@@ -323,7 +323,7 @@
     "41e85969-3b15-81fe-a300-f9f3d90c9dce": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "7.7"
     },
     "41f85969-3b15-811e-a26e-ec5cbb7ec237": {
       "approach_armed": true,
@@ -552,7 +552,7 @@
     },
     "42585969-3b15-8170-829c-d24cb4186aa0": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "42585969-3b15-8170-9ef5-d2aaeca2cb1e": {
