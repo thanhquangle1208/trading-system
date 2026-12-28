@@ -13,9 +13,9 @@
     "STABLE": "stable-2",
     "XTEN": "extended-2"
   },
-  "last_digest_date": "2026-12-27",
+  "last_digest_date": "2026-12-28",
   "lease": {
-    "heartbeat_utc": "2026-12-27T21:00:20Z",
+    "heartbeat_utc": "2026-12-28T01:02:08Z",
     "holder": "github"
   },
   "version": 1,
@@ -152,7 +152,7 @@
     },
     "41e85969-3b15-816f-b15a-fbf85bef17db": {
       "approach_armed": true,
-      "inside": true,
+      "inside": false,
       "invalidation_level_key": null
     },
     "41e85969-3b15-8176-a295-c4f354f87ea6": {
@@ -327,7 +327,7 @@
     },
     "41f85969-3b15-811e-a26e-ec5cbb7ec237": {
       "approach_armed": true,
-      "inside": false,
+      "inside": true,
       "invalidation_level_key": null
     },
     "41f85969-3b15-8129-b5d8-d3c542a441a1": {
@@ -603,7 +603,7 @@
     "42585969-3b15-81ac-8e5b-f0dc90c2a8a5": {
       "approach_armed": true,
       "inside": false,
-      "invalidation_level_key": null
+      "invalidation_level_key": "0.029"
     },
     "42585969-3b15-81c0-ac59-d46c878a93eb": {
       "approach_armed": true,
